@@ -14,7 +14,11 @@
   <a href="mailto:rehmanchaudhary1975@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://github.com/Rehmanchaudhary" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://ai101-ml-assignment-70177702-rehmanchaudhary.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Site-AI--101-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live AI-101 site"/></a>
+  <a href="https://github.com/Rehmanchaudhary/Rehmanchaudhary/blob/main/LICENSE" target="_blank"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge&logo=open-source-initiative&logoColor=white" alt="MIT License"/></a>
+  <a href="https://github.com/Rehmanchaudhary" target="_blank"><img src="https://img.shields.io/badge/Profile_Views-10_repos-blue?style=for-the-badge" alt="10 public repos"/></a>
 </p>
+
+> **What makes a profile look "heavy" is not the repo count — it is original, runnable work with live demos.** My teacher Dr. Muhammad Kazim (Kazimbalti) has 441 public repos, but ~417 of them (about 95%) are forks of other people's ROS / drone / SLAM projects — valuable as a research library, but not 441 original projects. He has no custom profile README at all; his profile is just his bio. I have 10 public repos, almost all original, and this profile is built to show that work, not to inflate a number.
 
 ---
 
@@ -98,12 +102,45 @@
 </p>
 
 <p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rehmanchaudhary&theme=tokyonight&hide_border=false&border_radius=10" alt="GitHub Streak" height="180"/>
+</p>
+
+<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rehmanchaudhary&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
 </p>
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Rehmanchaudhary&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies"/>
 </p>
+
+---
+
+## 🏅 GitHub Achievements — how they really work
+
+GitHub awards achievements **automatically** — you cannot add them yourself, and no badge image in a README earns one. They appear on the Achievements panel of your profile when you do the thing:
+
+| Achievement | How GitHub awards it |
+|---|---|
+| **Pull Shark** | Merge pull requests in your own repos / contribute PRs that get merged |
+| **Pair Extraordinaire** | Co-author commits with someone else |
+| **Quickdraw** | Close an issue or PR within 5 minutes of opening it |
+| **YOLO** | Merge a PR without a review |
+| **Arctic Code Vault Contributor** | Have code in a repo archived in the GitHub Arctic Code Vault (2020 snapshot — closed now, so new contributors cannot earn it) |
+| **Galaxy Brain** | Get your answers accepted in GitHub Discussions |
+| **Starstruck** | Have a repo starred by other people — the one I am working toward now |
+
+> I have **not** faked any achievement badge here. The trophy card above is generated live from my real GitHub data (github-profile-trophy), and the stats/streak cards above are generated the same way. My next real milestones are: first repo star from someone outside my class, first merged pull request, and first co-authored commit — those are what unlock Pull Shark, Pair Extraordinaire and Starstruck.
+
+## 🗺️ Roadmap to 100 repos — the honest way
+
+Kazim-level volume (441 repos) took years as a professor, and ~95% of it is forks. I will not fake 400 repos. My legitimate path to 100 is:
+
+1. **10 → 25 (now → next semester):** finish the AI product-development project, the AI Prompt Library, and 100 Days of AI — one small, finished, documented repo per week, not empty shells.
+2. **25 → 50:** fork-and-learn collections the right way — fork ROS / ML / Arduino repos I actually study, with a note in each fork's README on what I learned from it (this is exactly how Kazim's library grew).
+3. **50 → 100:** one repo per lab / assignment / mini-project, plus contributions (PRs) to other people's repos — PRs count toward achievements and toward looking like a real contributor, not just a collector.
+4. **Rule for every new repo:** a real README, a runnable example, a live link where possible, and an MIT License — no empty repos, no duplicate-upload names like `file (1).ipynb`.
+
+**Current count (verified 2026-12-06): 10 public repos · 4 followers · 0 stars on most repos yet — the next goal is stars, not count.**
 
 ---
 
