@@ -32,16 +32,16 @@ Ten AI labs, all running clean: web scraping, regression (R² 0.90), house-price
 
 ## Tech stack
 
-**Languages:** Python · C++ · JavaScript · SQL
-**AI / ML:** PyTorch · TensorFlow · scikit-learn · Pandas · NumPy · OpenCV · Groq LLMs
-**Web & APIs:** FastAPI · Flask · Streamlit · HTML/CSS
-**Robotics & embedded:** ROS 2 (learning) · Arduino · ESP32 · KiCad
-**Tools:** Git · GitHub · Docker · Linux · Vercel · Jupyter
+- **Languages:** Python · C++ · JavaScript · SQL
+- **AI / ML:** PyTorch · TensorFlow · scikit-learn · Pandas · NumPy · OpenCV · Groq LLMs
+- **Web & APIs:** FastAPI · Flask · Streamlit · HTML/CSS
+- **Robotics & embedded:** ROS 2 (learning) · Arduino · ESP32 · KiCad
+- **Tools:** Git · GitHub · Docker · Linux · Vercel · Jupyter
 
 ## Education
 
-**BS Robotics and Artificial Intelligence** — University of Lahore (5th semester)
-Focus: machine learning, AI automation, embedded systems, data analytics.
+- **BS Robotics and Artificial Intelligence** — University of Lahore (5th semester)
+- **Focus:** machine learning, AI automation, embedded systems, data analytics
 
 ## Currently (Dec 2026)
 
@@ -60,8 +60,7 @@ Focus: machine learning, AI automation, embedded systems, data analytics.
 
 ## Contact
 
-- **Contact email:** rehmanchaudhary1975@gmail.com
-- **Email-agent test address only:** abdulrehmanrauf5551@gmail.com — use this only to test the AI email agent, not to contact me
-- Portfolio: https://rehman-portfolio-rehmanchaudhary.vercel.app/
-- LinkedIn: https://www.linkedin.com/in/rehman-chaudhary-378698380/
-- Open to internships in Robotics & AI / AI automation.
+- **Contact email (to contact me):** [rehmanchaudhary1975@gmail.com](mailto:rehmanchaudhary1975@gmail.com)
+- **Email-agent test address only:** [abdulrehmanrauf5551@gmail.com](mailto:abdulrehmanrauf5551@gmail.com) — use this only to test the AI email agent, not to contact me
+- **Portfolio:** [View my portfolio](https://rehman-portfolio-rehmanchaudhary.vercel.app/)
+- **LinkedIn:** [Abdul Rehman on LinkedIn](https://www.linkedin.com/in/rehman-chaudhary-378698380/)
