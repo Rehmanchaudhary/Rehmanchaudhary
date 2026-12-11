@@ -4,73 +4,64 @@
 
 I build ML models, AI agents, and embedded robots — and ship them live, not just in notebooks.
 
+**Open to internships in Robotics & AI / AI automation** — 5th semester, BS Robotics and Artificial Intelligence, University of Lahore.
+
 [Portfolio](https://rehman-portfolio-rehmanchaudhary.vercel.app/) ·
 [LinkedIn](https://www.linkedin.com/in/rehman-chaudhary-378698380/) ·
-[Email](mailto:rehmanchaudhary1975@gmail.com)
+[Contact email](mailto:rehmanchaudhary1975@gmail.com)
 
 ## Featured work
 
-### [AI101 ML Assignment](https://github.com/Rehmanchaudhary/AI101-ML-Assignment-70177702) — [Live site](https://ai101-ml-assignment-70177702-rehmanchaudhary.vercel.app/)
+### [AI-101 ML Assignment](https://github.com/Rehmanchaudhary/AI101-ML-Assignment-70177702) — [Live site](https://ai101-ml-assignment-70177702-rehmanchaudhary.vercel.app/)
 All **9/9 tasks** across numerical, numerical+text, and sequence-to-sequence data: 9 executed notebooks and 9 two-page IEEE reports. Graded tasks A2 (concrete strength), B1 (fake job postings), and C3 (image captioning).
 Highlights: A1 tuned Logistic Regression F1 **0.9880** (ROC-AUC 0.9977) · C3 BLEU-4 **20.93** · C2 t5-small ROUGE-1 **21.93** with a 20-sample hallucination audit.
 
 ### [AI Email Automation](https://github.com/Rehmanchaudhary/Ai-email-automation)
 A live autonomous agent that reads incoming Gmail, classifies it, and sends an AI-generated reply — Groq LLM + Gmail API, deployed on Render with UptimeRobot monitoring.
-Try it: email **abdulrehmanrauf5551@gmail.com** and an automatic reply should arrive within a couple of minutes.
+Try it: email the agent's test address, **abdulrehmanrauf5551@gmail.com** (for testing the agent only — please use the contact email below to contact me), and an automatic reply should arrive within a couple of minutes.
 
 ### [Introduction to Artificial Intelligence — Labs 1–10](https://github.com/Rehmanchaudhary/Introduction-to-Artificial-Intelligence)
 Ten AI labs, all running clean: web scraping, regression (R² 0.90), house-price modelling, a FastAPI service with **11/11 tests passing**, a CNN at **98.88%** on MNIST, an LSTM Seq2Seq translator, and a 3-agent crew.
 
-### More projects
-- [Currency Explorer Dashboard](https://github.com/Rehmanchaudhary/currency-explorer-dashboard-xd) — interactive Streamlit dashboard for ISO 4217 currency data · [Live](https://currency-explorer-dashboard-xd-weq2n8zfxsydq9pv5hsfuz.streamlit.app/)
-- [Maze / Line-Follower Robot](https://github.com/Rehmanchaudhary/maze-line-follower-robot) — autonomous maze-solving with left-hand wall-following (Arduino Nano, IR sensors, L298N)
-- [Aegis-Agent](https://github.com/Rehmanchaudhary/Aegis-Agent) — LLM tool-calling agent that evaluates freelance leads and drafts proposals (Groq)
+## What I do
+
+- **AI automation** — agents that read, decide, and act on real inputs (email, leads, documents), with a human-readable result every time.
+- **Machine learning** — classification, regression, and sequence-to-sequence models, evaluated honestly with held-out test sets and error analysis.
+- **Robotics & embedded** — Arduino / ESP32 robots that sense, decide, and move: maze solving, parking, and gesture control.
+- **Live products** — dashboards and APIs deployed on Vercel, Render, and Streamlit, so anyone can open a link and use them.
 
 ## Tech stack
 
 **Languages:** Python · C++ · JavaScript · SQL
 **AI / ML:** PyTorch · TensorFlow · scikit-learn · Pandas · NumPy · OpenCV · Groq LLMs
 **Web & APIs:** FastAPI · Flask · Streamlit · HTML/CSS
-**Robotics & embedded:** ROS 2 · Arduino · ESP32 · KiCad
+**Robotics & embedded:** ROS 2 (learning) · Arduino · ESP32 · KiCad
 **Tools:** Git · GitHub · Docker · Linux · Vercel · Jupyter
 
 ## Education
 
-**BS Robotics and Artificial Intelligence** — University of Lahore
+**BS Robotics and Artificial Intelligence** — University of Lahore (5th semester)
 Focus: machine learning, AI automation, embedded systems, data analytics.
 
-
-## What I do
-
-- **AI automation** — agents that read, decide, and act on real inputs
-  (email, leads, documents), with a human-readable result every time.
-- **Machine learning** — classification, regression, and sequence-to-sequence
-  models, evaluated honestly with held-out test sets and error analysis.
-- **Robotics & embedded** — Arduino / ESP32 robots that sense, decide, and
-  move: maze solving, parking, and gesture control.
-- **Live products** — dashboards and APIs deployed on Vercel, Render, and
-  Streamlit, so anyone can open a link and use them.
-
-## Currently
+## Currently (Dec 2026)
 
 - Building my next AI product-development project as a full-stack web app.
-- Working through ROS 2 robot programming (Ubuntu, turtlesim, LIMO robot).
+- Learning ROS 2 robot programming (Ubuntu, turtlesim, LIMO robot).
 - Keeping the AI-101 assignment and AI labs repos clean and fully runnable.
 
 ## Also building
 
+- [Currency Explorer Dashboard](https://github.com/Rehmanchaudhary/currency-explorer-dashboard-xd) — interactive Streamlit dashboard for ISO 4217 currency data · [Live](https://currency-explorer-dashboard-xd-weq2n8zfxsydq9pv5hsfuz.streamlit.app/)
+- [Maze / Line-Follower Robot](https://github.com/Rehmanchaudhary/maze-line-follower-robot) — autonomous maze-solving with left-hand wall-following (Arduino Nano, IR sensors, L298N)
+- [Aegis-Agent](https://github.com/Rehmanchaudhary/Aegis-Agent) — LLM tool-calling agent that evaluates freelance leads and drafts proposals (Groq)
 - [Autonomous Parking Robot](https://github.com/Rehmanchaudhary/autonomous-parking-robot) — ultrasonic sensing with servo steering
 - [Custom PCB Design](https://github.com/Rehmanchaudhary/custom-pcb-design) — KiCad board, physically etched and soldered
 - [Gesture Bluetooth Robot Car](https://github.com/Rehmanchaudhary/gesture-bluetooth-robot-car) — hand-gesture controlled car
 
 ## Contact
 
+- **Contact email:** rehmanchaudhary1975@gmail.com
+- **Email-agent test address only:** abdulrehmanrauf5551@gmail.com — use this only to test the AI email agent, not to contact me
 - Portfolio: https://rehman-portfolio-rehmanchaudhary.vercel.app/
 - LinkedIn: https://www.linkedin.com/in/rehman-chaudhary-378698380/
-- Email: rehmanchaudhary1975@gmail.com
-
-## GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rehmanchaudhary&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="160"/>
-</p>
+- Open to internships in Robotics & AI / AI automation.
