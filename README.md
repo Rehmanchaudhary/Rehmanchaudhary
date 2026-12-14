@@ -16,12 +16,15 @@ I build ML models, AI agents, and embedded robots — and ship them live, not ju
 All **9/9 tasks** across numerical, numerical+text, and sequence-to-sequence data: 9 executed notebooks and 9 two-page IEEE reports. Graded tasks A2 (concrete strength), B1 (fake job postings), and C3 (image captioning).
 Highlights: A1 tuned Logistic Regression F1 **0.9880** (ROC-AUC 0.9977) · C3 BLEU-4 **20.93** · C2 t5-small ROUGE-1 **21.93** with a 20-sample hallucination audit.
 
-### [AI Email Automation](https://github.com/Rehmanchaudhary/Ai-email-automation)
+### [AI Email Automation](https://github.com/Rehmanchaudhary/ai-email-automation)
 A live autonomous agent that reads incoming Gmail, classifies it, and sends an AI-generated reply — Groq LLM + Gmail API, deployed on Render with UptimeRobot monitoring.
 Try it: email the agent's test address, **abdulrehmanrauf5551@gmail.com** (for testing the agent only — please use the contact email below to contact me), and an automatic reply should arrive within a couple of minutes.
 
 ### [Introduction to Artificial Intelligence — Labs 1–10](https://github.com/Rehmanchaudhary/Introduction-to-Artificial-Intelligence)
 Ten AI labs, all running clean: web scraping, regression (R² 0.90), house-price modelling, a FastAPI service with **11/11 tests passing**, a CNN at **98.88%** on MNIST, an LSTM Seq2Seq translator, and a 3-agent crew.
+
+### [ROS 2 Robot Programming — Labs 1-8](https://github.com/Rehmanchaudhary/ros2-robot-programming) — [Live site](https://rehmanchaudhary.github.io/ros2-robot-programming/)
+Eight ROS 2 labs built and demo-tested on Ubuntu 22.04 with Humble: nodes, topics, services, actions, custom interfaces, parameters, launch files, bags, a turtlesim go-to-goal controller, and a URDF/Xacro robot model displayed in RViz. Four packages, clean `colcon build`.
 
 ## What I do
 
@@ -35,7 +38,7 @@ Ten AI labs, all running clean: web scraping, regression (R² 0.90), house-price
 - **Languages:** Python · C++ · JavaScript · SQL
 - **AI / ML:** PyTorch · TensorFlow · scikit-learn · Pandas · NumPy · OpenCV · Groq LLMs
 - **Web & APIs:** FastAPI · Flask · Streamlit · HTML/CSS
-- **Robotics & embedded:** ROS 2 (learning) · Arduino · ESP32 · KiCad
+- **Robotics & embedded:** ROS 2 Humble · Arduino · ESP32 · KiCad
 - **Tools:** Git · GitHub · Docker · Linux · Vercel · Jupyter
 
 ## Education
@@ -46,12 +49,12 @@ Ten AI labs, all running clean: web scraping, regression (R² 0.90), house-price
 ## Currently (Dec 2026)
 
 - Building my next AI product-development project as a full-stack web app.
-- Learning ROS 2 robot programming (Ubuntu, turtlesim, LIMO robot).
+- Completed ROS 2 robot programming Labs 1-8 (Ubuntu 22.04, Humble, turtlesim, URDF/Xacro).
 - Keeping the AI-101 assignment and AI labs repos clean and fully runnable.
 
 ## Also building
 
-- [Currency Explorer Dashboard](https://github.com/Rehmanchaudhary/currency-explorer-dashboard-xd) — interactive Streamlit dashboard for ISO 4217 currency data · [Live](https://currency-explorer-dashboard-xd-weq2n8zfxsydq9pv5hsfuz.streamlit.app/)
+- [Currency Explorer Dashboard](https://github.com/Rehmanchaudhary/currency-explorer-dashboard) — interactive Streamlit dashboard for ISO 4217 currency data · [Live](https://currency-explorer-dashboard-xd-weq2n8zfxsydq9pv5hsfuz.streamlit.app/)
 - [Maze / Line-Follower Robot](https://github.com/Rehmanchaudhary/maze-line-follower-robot) — autonomous maze-solving with left-hand wall-following (Arduino Nano, IR sensors, L298N)
 - [Aegis-Agent](https://github.com/Rehmanchaudhary/Aegis-Agent) — LLM tool-calling agent that evaluates freelance leads and drafts proposals (Groq)
 - [Autonomous Parking Robot](https://github.com/Rehmanchaudhary/autonomous-parking-robot) — ultrasonic sensing with servo steering
