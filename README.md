@@ -26,6 +26,9 @@ Ten AI labs, all running clean: web scraping, regression (R² 0.90), house-price
 ### [ROS 2 Robot Programming — Labs 1-8](https://github.com/Rehmanchaudhary/ros2-robot-programming) — [Live site](https://rehmanchaudhary.github.io/ros2-robot-programming/)
 Eight ROS 2 labs built and demo-tested on Ubuntu 22.04 with Humble: nodes, topics, services, actions, custom interfaces, parameters, launch files, bags, a turtlesim go-to-goal controller, and a URDF/Xacro robot model displayed in RViz. Four packages, clean `colcon build`.
 
+### [Autonomous Security Rover](https://github.com/Rehmanchaudhary/autonomous-security-rover)
+A 4WD rover that patrols on its own: ESP32-S3 control with servo-scanned ultrasonic obstacle avoidance, ESP32-CAM live streaming, YOLO11n human detection on the video feed, and a Firebase-backed monitoring dashboard.
+
 ## What I do
 
 - **AI automation** — agents that read, decide, and act on real inputs (email, leads, documents), with a human-readable result every time.
