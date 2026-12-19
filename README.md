@@ -12,6 +12,9 @@ I build ML models, AI agents, and embedded robots — and ship them live, not ju
 
 ## Featured work
 
+### [LeafSense AI](https://github.com/Rehmanchaudhary/leafsense-ai) — [Live site](https://getleafsense.vercel.app/)
+Intelligent crop-health platform with on-device leaf disease detection across 38 classes, confidence-based rejection, treatment guidance, weather outbreak-risk scoring, and a simulated robotic greenhouse scout. Held-out PlantVillage accuracy **95.35%** (10,439/10,948), with field-photo limitations stated openly in the AI Lab.
+
 ### [AI-101 ML Assignment](https://github.com/Rehmanchaudhary/AI101-ML-Assignment-70177702) — [Live site](https://ai101-ml-assignment-70177702-rehmanchaudhary.vercel.app/)
 All **9/9 tasks** across numerical, numerical+text, and sequence-to-sequence data: 9 executed notebooks and 9 two-page IEEE reports. Graded tasks A2 (concrete strength), B1 (fake job postings), and C3 (image captioning).
 Highlights: A1 tuned Logistic Regression F1 **0.9880** (ROC-AUC 0.9977) · C3 BLEU-4 **20.93** · C2 t5-small ROUGE-1 **21.93** with a 20-sample hallucination audit.
