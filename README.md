@@ -15,13 +15,15 @@ I build ML models, AI agents, and embedded robots — and ship them live, not ju
 ### [LeafSense AI](https://github.com/Rehmanchaudhary/leafsense-ai) — [Live site](https://getleafsense.vercel.app/)
 Intelligent crop-health platform with on-device leaf disease detection across 38 classes, confidence-based rejection, treatment guidance, weather outbreak-risk scoring, and a simulated robotic greenhouse scout. Held-out PlantVillage accuracy **95.35%** (10,439/10,948), with field-photo limitations stated openly in the AI Lab.
 
+### [Smart Gesture Control System](https://github.com/Rehmanchaudhary/smart-gesture-control) — [Live demo](https://rehmanchaudhary.github.io/smart-gesture-control/)
+Real-time, camera-based hand gesture recognition supporting 21 gestures, with Explain, Control, and Learn modes. Runs entirely on-device with MediaPipe; a Python/OpenCV version is included.
+
 ### [AI-101 ML Assignment](https://github.com/Rehmanchaudhary/AI101-ML-Assignment-70177702) — [Live site](https://ai101-ml-assignment-70177702-rehmanchaudhary.vercel.app/)
 All **9/9 tasks** across numerical, numerical+text, and sequence-to-sequence data: 9 executed notebooks and 9 two-page IEEE reports. Graded tasks A2 (concrete strength), B1 (fake job postings), and C3 (image captioning).
 Highlights: A1 tuned Logistic Regression F1 **0.9880** (ROC-AUC 0.9977) · C3 BLEU-4 **20.93** · C2 t5-small ROUGE-1 **21.93** with a 20-sample hallucination audit.
 
 ### [AI Email Automation](https://github.com/Rehmanchaudhary/ai-email-automation)
-A live autonomous agent that reads incoming Gmail, classifies it, and sends an AI-generated reply — Groq LLM + Gmail API, deployed on Render with UptimeRobot monitoring.
-Try it: email the agent's test address, **abdulrehmanrauf5551@gmail.com** (for testing the agent only — please use the contact email below to contact me), and an automatic reply should arrive within a couple of minutes.
+Cloud-deployed agent that reads incoming Gmail, classifies it, and sends an AI-generated reply — Groq LLM + Gmail API on Render, with UptimeRobot monitoring.
 
 ### [Introduction to Artificial Intelligence — Labs 1–10](https://github.com/Rehmanchaudhary/Introduction-to-Artificial-Intelligence)
 Ten AI labs, all running clean: web scraping, regression (R² 0.90), house-price modelling, a FastAPI service with **11/11 tests passing**, a CNN at **98.88%** on MNIST, an LSTM Seq2Seq translator, and a 3-agent crew.
@@ -52,12 +54,12 @@ A 4WD rover that patrols on its own: ESP32-S3 control with servo-scanned ultraso
 
 ## Education
 
-- **BS Robotics and Artificial Intelligence** — University of Lahore (5th semester)
+- **BS Robotics and Artificial Intelligence** — University of Lahore (5th semester, admitted on a 100% merit scholarship)
 - **Focus:** machine learning, AI automation, embedded systems, data analytics
 
 ## Currently (Dec 2026)
 
-- Building my next AI product-development project as a full-stack web app.
+- Building AI products with live demos, most recently the Smart Gesture Control System.
 - Completed ROS 2 robot programming Labs 1-8 (Ubuntu 22.04, Humble, turtlesim, URDF/Xacro).
 - Keeping the AI-101 assignment and AI labs repos clean and fully runnable.
 
