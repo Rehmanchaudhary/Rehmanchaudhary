@@ -6,6 +6,8 @@ I am a fifth-semester undergraduate student interested in robotics, machine lear
 
 Open to academic collaboration and international exchange opportunities.
 
+**Contact:** [70177702@student.uol.edu.pk](mailto:70177702@student.uol.edu.pk) · [Portfolio](https://rehman-portfolio-rehmanchaudhary.vercel.app/)
+
 ## Featured work
 
 ### [LeafSense AI](https://github.com/Rehmanchaudhary/leafsense-ai) — [Live site](https://getleafsense.vercel.app/)
