@@ -8,7 +8,7 @@ I build ML models, AI agents, and embedded robots — and ship them live, not ju
 
 [Portfolio](https://rehman-portfolio-rehmanchaudhary.vercel.app/) ·
 [LinkedIn](https://www.linkedin.com/in/rehman-chaudhary-378698380/) ·
-[Contact email](mailto:rehmanchaudhary1975@gmail.com)
+[Contact email](mailto:70177702@student.uol.edu.pk)
 
 ## Featured work
 
@@ -74,7 +74,7 @@ A 4WD rover that patrols on its own: ESP32-S3 control with servo-scanned ultraso
 
 ## Contact
 
-- **Contact email (to contact me):** [rehmanchaudhary1975@gmail.com](mailto:rehmanchaudhary1975@gmail.com)
+- **Contact email (to contact me):** [70177702@student.uol.edu.pk](mailto:70177702@student.uol.edu.pk)
 - **Email-agent test address only:** [abdulrehmanrauf5551@gmail.com](mailto:abdulrehmanrauf5551@gmail.com) — use this only to test the AI email agent, not to contact me
 - **Portfolio:** [View my portfolio](https://rehman-portfolio-rehmanchaudhary.vercel.app/)
 - **LinkedIn:** [Abdul Rehman on LinkedIn](https://www.linkedin.com/in/rehman-chaudhary-378698380/)
