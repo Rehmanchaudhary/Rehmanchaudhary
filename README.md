@@ -7,7 +7,6 @@ I build ML models, AI agents, and embedded robots — and ship them live, not ju
 **Open to internships in Robotics & AI / AI automation** — 5th semester, BS Robotics and Artificial Intelligence, University of Lahore.
 
 [Portfolio](https://rehman-portfolio-rehmanchaudhary.vercel.app/) ·
-[LinkedIn](https://www.linkedin.com/in/rehman-chaudhary-378698380/) ·
 [Contact email](mailto:70177702@student.uol.edu.pk)
 
 ## Featured work
@@ -60,4 +59,3 @@ Autonomous navigation, on-device computer vision, and agricultural robotics.
 
 - **Email:** [70177702@student.uol.edu.pk](mailto:70177702@student.uol.edu.pk)
 - **Portfolio:** [View my portfolio](https://rehman-portfolio-rehmanchaudhary.vercel.app/)
-- **LinkedIn:** [Abdul Rehman on LinkedIn](https://www.linkedin.com/in/rehman-chaudhary-378698380/)
