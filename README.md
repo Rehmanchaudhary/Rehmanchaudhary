@@ -1,6 +1,6 @@
 # Abdul Rehman
 
-**BS Robotics & AI, University of Lahore (Class of 2028) | ROS 2, Computer Vision, Embedded AI**
+**BS Robotics & AI (Class of 2028) | ROS 2, Computer Vision, Embedded AI**
 
 I build practical AI systems across computer vision, autonomous robotics and applied machine learning, with an emphasis on working products, honest evaluation and clean engineering.
 
@@ -35,7 +35,7 @@ Real-time, camera-based hand gesture recognition supporting 21 gestures, with Ex
 
 ## Education
 
-- **BS Robotics and Artificial Intelligence** — University of Lahore, admitted on a 100% merit scholarship
+- **BS Robotics and Artificial Intelligence** — admitted on a 100% merit scholarship
 - **Expected graduation:** 2028
 - **Focus:** machine learning, computer vision, ROS 2, embedded systems
 
