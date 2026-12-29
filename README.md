@@ -1,14 +1,17 @@
 # Abdul Rehman
 
-**BS Robotics & Artificial Intelligence Undergraduate | University of Lahore, Pakistan**
+**BS Robotics & AI, University of Lahore (Class of 2028) | ROS 2, Computer Vision, Embedded AI**
 
-I am a fifth-semester undergraduate student interested in robotics, machine learning, computer vision and autonomous systems. My work focuses on practical AI applications, robotics simulations and embedded systems.
+I build practical AI systems across computer vision, autonomous robotics and applied machine learning, with an emphasis on working products, honest evaluation and clean engineering.
 
 Open to academic collaboration and international exchange opportunities.
 
-**Contact:** [70177702@student.uol.edu.pk](mailto:70177702@student.uol.edu.pk) · [Portfolio](https://rehman-portfolio-rehmanchaudhary.vercel.app/)
+**Contact:** [rehmanchaudhary1975@gmail.com](mailto:rehmanchaudhary1975@gmail.com) · [Portfolio](https://rehman-portfolio-rehmanchaudhary.vercel.app/)
 
 ## Featured work
+
+### [ClauseGuard](https://github.com/Rehmanchaudhary/clauseguard) — [Live demo](https://clauseguard-bay-xi.vercel.app)
+Multi-agent contract risk copilot: clause extraction, risk scoring, missing-protection checks, a negotiation playbook, and a Negotiation Impact Simulator that ranks which clause fix reduces risk the most. Offline, zero dependencies, with CI and CodeQL.
 
 ### [LeafSense AI](https://github.com/Rehmanchaudhary/leafsense-ai) — [Live site](https://getleafsense.vercel.app/)
 Intelligent crop-health platform with on-device leaf disease detection across 38 classes, confidence-based rejection, treatment guidance, weather outbreak-risk scoring, and a simulated robotic greenhouse scout. Held-out PlantVillage accuracy **95.35%** (10,439/10,948), with field-photo limitations stated openly in the AI Lab.
@@ -32,7 +35,7 @@ Real-time, camera-based hand gesture recognition supporting 21 gestures, with Ex
 
 ## Education
 
-- **BS Robotics and Artificial Intelligence** — University of Lahore (5th semester, admitted on a 100% merit scholarship)
+- **BS Robotics and Artificial Intelligence** — University of Lahore, admitted on a 100% merit scholarship
 - **Expected graduation:** 2028
 - **Focus:** machine learning, computer vision, ROS 2, embedded systems
 
@@ -40,13 +43,7 @@ Real-time, camera-based hand gesture recognition supporting 21 gestures, with Ex
 
 Autonomous navigation, on-device computer vision, and agricultural robotics.
 
-## Currently
-
-- Recent work: Smart Gesture Control System, with a live browser demo.
-- Completed academic ROS 2 robot programming laboratory work, Labs 1-8 (Ubuntu 22.04, Humble, turtlesim, URDF/Xacro).
-
-
 ## Contact
 
-- **Email:** [70177702@student.uol.edu.pk](mailto:70177702@student.uol.edu.pk)
+- **Email:** [rehmanchaudhary1975@gmail.com](mailto:rehmanchaudhary1975@gmail.com)
 - **Portfolio:** [View my portfolio](https://rehman-portfolio-rehmanchaudhary.vercel.app/)
