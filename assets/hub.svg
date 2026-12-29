@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="92" viewBox="0 0 1080 92">
+<rect width="1080" height="92" rx="20" fill="#070b1d"/>
+<path d="M90 46 H990 M180 46 V92 M540 46 V92 M900 46 V92" stroke="#38bdf8" stroke-opacity=".5" stroke-dasharray="6 7" fill="none"/>
+<circle cx="540" cy="46" r="26" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/><circle cx="540" cy="46" r="9" fill="#38bdf8"/>
+<text x="540" y="20" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" letter-spacing="4" fill="#93c5fd">SYSTEMS CONSTELLATION</text>
+<text x="180" y="38" text-anchor="middle" font-family="Segoe UI,Arial" font-size="14" fill="#cbd5e1">AI PRODUCTS</text>
+<text x="900" y="38" text-anchor="middle" font-family="Segoe UI,Arial" font-size="14" fill="#cbd5e1">ROBOTICS</text>
+</svg>
