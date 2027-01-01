@@ -81,3 +81,4 @@ Autonomous navigation, on-device computer vision, and agricultural robotics.
 
 - **Email:** [rehmanchaudhary1975@gmail.com](mailto:rehmanchaudhary1975@gmail.com)
 - **Portfolio:** [View my portfolio](https://rehman-portfolio-rehmanchaudhary.vercel.app/)
+- **GitHub:** [github.com/Rehmanchaudhary](https://github.com/Rehmanchaudhary)
