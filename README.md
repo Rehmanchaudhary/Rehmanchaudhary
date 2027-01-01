@@ -1,8 +1,8 @@
 # Abdul Rehman
 
-**Building AI products | ROS 2, Computer Vision, Embedded AI**
+**Built AI products | ROS 2, Computer Vision, Embedded AI**
 
-I build practical AI systems across computer vision, autonomous robotics and applied machine learning, with an emphasis on working products, honest evaluation and clean engineering.
+I have built practical AI systems across computer vision, autonomous robotics and applied machine learning, with an emphasis on working products, honest evaluation and clean engineering.
 
 Open to academic collaboration and international opportunities.
 
@@ -47,6 +47,19 @@ A 4WD rover that patrols on its own: ESP32-S3 control with servo-scanned ultraso
 ### [Smart Gesture Control System](https://github.com/Rehmanchaudhary/smart-gesture-control) — [Live demo](https://rehmanchaudhary.github.io/smart-gesture-control/)
 Real-time, camera-based hand gesture recognition supporting 21 gestures, with Explain, Control, and Learn modes. Runs entirely on-device with MediaPipe; a Python/OpenCV version is included.
 
+## Also built
+
+- [AI Email Automation](https://github.com/Rehmanchaudhary/ai-email-automation) — Gmail classification and reply pipeline (automatic replies currently paused pending token renewal)
+- [Aegis Agent](https://github.com/Rehmanchaudhary/Aegis-Agent) — LLM tool-calling agent for freelance lead evaluation
+- [Currency Explorer Dashboard](https://github.com/Rehmanchaudhary/currency-explorer-dashboard) — ISO 4217 Streamlit dashboard, [live](https://currency-explorer-dashboard-xd-weq2n8zfxsydq9pv5hsfuz.streamlit.app/)
+- [ROS 2 Robot Programming](https://github.com/Rehmanchaudhary/ros2-robot-programming) — Labs 1-8 on ROS 2 Humble
+- [Maze / Line-Follower Robot](https://github.com/Rehmanchaudhary/maze-line-follower-robot) — left-hand wall-following and IR line-following
+- [Autonomous Car Parking Robot](https://github.com/Rehmanchaudhary/autonomous-parking-robot) — ultrasonic sensing and servo steering
+- [Gesture & Bluetooth Robot Car](https://github.com/Rehmanchaudhary/gesture-bluetooth-robot-car) — Arduino sensor and Bluetooth control
+- [Custom PCB Design](https://github.com/Rehmanchaudhary/custom-pcb-design) — KiCad schematic and PCB, physically etched and soldered
+- [Introduction to AI Labs](https://github.com/Rehmanchaudhary/Introduction-to-Artificial-Intelligence) — Labs 1-10, runnable
+- [AI-101 ML Assignment](https://github.com/Rehmanchaudhary/AI101-ML-Assignment-70177702) — all 9 tasks with executed notebooks
+
 ## Tech stack
 
 - **Languages:** Python · C++ · JavaScript
@@ -57,7 +70,7 @@ Real-time, camera-based hand gesture recognition supporting 21 gestures, with Ex
 
 ## Education
 
-- **BS Robotics and Artificial Intelligence** — admitted on a 100% merit scholarship
+- **BS Robotics and Artificial Intelligence** (6th semester) — admitted on a 100% merit scholarship
 - **Focus:** machine learning, computer vision, ROS 2, embedded systems
 
 ## Research interests
